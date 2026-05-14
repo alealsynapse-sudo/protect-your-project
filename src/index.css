@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'DM Sans', sans-serif;
+}
+
+body {
+  background-color: #F8F9FB;
+  color: #333;
+}
+
+.sidebar-dark {
+  background-color: #072B4F;
+}
+
+.topbar-white {
+  background-color: #FFFFFF;
+}
+
+.risk-high {
+  color: #D63B3B;
+}
+
+.risk-medium {
+  color: #E07B1A;
+}
+
+.risk-low {
+  color: #1E8E5C;
+}
+
+.risk-info {
+  color: #0B3D6B;
+}
+
+.chevron-rotate {
+  transition: transform 0.3s ease;
+}
+
+.chevron-rotate.open {
+  transform: rotate(180deg);
+}
+
+.pulse-animation {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
